@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wobble Works — a physics sandbox on a workbench</title>
+<meta name="description" content="Build towers, bridges and questionable cars on a workshop bench, then knock them down. A physics sandbox that runs entirely in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <h1>Wobble Works</h1>
+    <p class="tagline">a physics sandbox on a workbench</p>
+  </div>
+  <p id="say" class="say" role="status" aria-live="polite">Warming up the bench…</p>
+  <div class="top-actions">
+    <span id="stats" class="stats">0 things on the bench</span>
+    <button id="gravityBtn" type="button">Gravity: on</button>
+    <button id="pauseBtn" type="button">Pause</button>
+    <button id="muteBtn" type="button">Sound: on</button>
+    <button id="clearBtn" type="button" class="danger">Clear bench</button>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="panel left">
+    <h2>Tools</h2>
+    <div id="tools" class="tools"></div>
+    <h2>Material</h2>
+    <div id="materials" class="materials"></div>
+    <h2>Size</h2>
+    <input id="sizeRange" type="range" min="18" max="52" value="30" aria-label="Spawn size">
+    <p class="fineprint">Keys G B N W L P C X E pick a tool. Space pauses. M mutes.</p>
+  </aside>
+
+  <main id="stage" class="stage">
+    <canvas id="game" aria-label="Wobble Works play area: a workbench where you stack, launch and topple physics objects"></canvas>
+  </main>
+
+  <aside class="panel right">
+    <h2>Scenes</h2>
+    <div id="scenes" class="scenes"></div>
+    <h2>Challenges</h2>
+    <div id="challenges" class="challenges"></div>
+    <h2>Bench notes</h2>
+    <p class="note">Drag with the Grab tool and let go mid-swing to throw. The Cannon works like a slingshot: pull back, release, apologise later.</p>
+    <p class="note">Flip gravity and balloons stop being the only things on the ceiling.</p>
+  </aside>
+</div>
+
+<script src="src/config.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/bodies.js"></script>
+<script src="src/render.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/shots.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
